@@ -1,0 +1,30 @@
+body{
+    background-color: #f4f7fb;
+}
+h1{
+    color: #0b2a6b;
+}
+p{
+    line-height: 1.6;
+}
+a{
+    color: #0b2a6b;
+}
+h1, h2, h3{
+    color: #0b2a6b;
+}
+.card{
+    background-color: #f4f7fb;
+}
+#main-title{
+    text-transform: uppercase;
+}
+nav a{
+    text-decoration: none;
+}
+p {color: blue;}
+h1 {color: green;}
+
+.red-text {
+    color: red;
+}
