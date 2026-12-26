@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godspet Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="top">
+        <nav>
+            <h1>Godspet Restaurant</h1>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Eat Healthy, Live Healthy.</h2>
+        <p>We prepare fresh, healthy meals</p>
+        <a href="#contact" class="btn">Taste the Difference</a>
+    </section>
+    
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Local Healthy Delicacies</h3>
+                <p>Rice, soups, swallow, and grilled dishes made the healthy way.</p><br>
+                <p>Enjoy Jollof rice, vegetable soup, pounded yam, and grilled fish, full of flavour.</p>
+            </div>
+
+            <div class="card">
+                <h3>Continental Dishes</h3>
+                <p>Beef stir fry with vegetables, mashed potatoes with grilled fish, and pasta in rich tomato sauce.</p><br>
+                <p>Finished with fresh fruit salad, or start your day with pancakes and honey.</p>
+            </div>
+
+            <div class="card">
+                <h3>Healthy Meal Plans</h3>
+                <p>Family weekly plans, diabetic-friendly meals, and weight loss plans,</p><br>
+                <p>prepare fresh for you. Eat well every day without cooking or counting calories yourself.</p>
+            </div>
+
+        </div>
+    </section>
+    <section id="gallery">
+        <h2>Our Gallery</h2>
+        <div class="gallery">
+            <img src="images/Jollof Rice with Grilled Fish.jpg" alt="Jollof Rice">
+            <img src="images/Egusi soup with swallow.jpg" alt="Egusi soup">
+            <img src="images/Mashed potatoes with sauce.jpg" alt="Mashed potatoes">
+            <img src="images/Pasta with vegetable.jpg" alt="Pasta with tomato">
+            <img src="images/Vegetable Stir Fry.jpg" alt="stir fry">
+            <img src="images/Akara with Pap & bread.jpg" alt="Akara">
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Order/Contact Us</h2>
+        <form>
+            <label for="name">Your Name</label>
+            <input type="text" name="name" id="name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="phone" id="phone" required>
+
+            <label for="menu">What do you want?</label>
+            <select id="menu" name="menu">
+                <option>Local Healthy Delicacies</option>
+                <option>Continental Dishes</option>
+                <option>Healthy Meal Plans</option>
+            </select>
+
+            <label for="message">Your Message</label>
+            <textarea name="message" id="message" rows="4"></textarea>
+
+            <button type="submit">Send Order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Godspet Restaurant, Abuja, Nigeria</p>
+        <p>Open Monday to Saturday, 8am to 9pm</p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>
