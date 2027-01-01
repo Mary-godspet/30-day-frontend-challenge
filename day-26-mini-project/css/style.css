@@ -1,0 +1,83 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.app {
+    max-width: 420px;
+    margin: 40px auto;
+    background: white;
+    padding: 24px;
+    border-radius: 12px; 
+}
+
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#tipButtons {
+    display: flex;
+    gap: 8px;
+}
+
+.tip-btn {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tip-btn:hover {
+    background: #e8f5e9;
+}
+
+.tip-btn.selected {
+    background: #1b7a43;
+    color: white;
+    border-color: #1b7a43;
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: #1b7a43;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    min-height: 20px;
+}
+
+#result {
+    margin-top: 20px;
+    background: #f4f6f8;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+#result span {
+    font-weight: bold;
+}
